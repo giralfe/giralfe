@@ -7,14 +7,14 @@ I write software for games and for research: gameplay and AI systems, engines an
 - MSc Computer Science & Engineering, TU/e (graduating March 2027, expected)
 - BSc Creative Media & Game Technologies, BUas
 - Eindhoven, the Netherlands
-- Portfolio: [giralfe.github.io/portfolio](https://giralfe.github.io/portfolio/)
+- Portfolio: [ralphwarrand.dev](https://ralphwarrand.dev/)
 - [LinkedIn](https://linkedin.com/in/ralphwarrand)
 
 ---
 
 ## Selected work
 
-### [Flatland](https://giralfe.github.io/portfolio/flatland-thesis/): 2D multibody simulation engine (MSc thesis)
+### [Flatland](https://ralphwarrand.dev/flatland-thesis/): 2D multibody simulation engine (MSc thesis)
 An Entity Component System for 2D constrained multibody simulation, co-supervised by Claude Lacoursière (Umeå University / Algoryx). Bodies of any degree-of-freedom width write into one shared solver view advanced by the Spook stepper; joints, contacts, elastic elements and circuit nodes are all compliant constraint rows. C++17 core, Python host.
 
 ### [HexForge](https://github.com/giralfe/HexForge)
@@ -28,10 +28,10 @@ NES emulator in Java with a bus-driven clock, six mappers, a CRT simulation and 
 
 ### More on the portfolio
 - [Small Dragon Big Appetite](https://store.steampowered.com/app/3198260/Small_Dragon_Big_Appetite/) (Steam): profiled an AI crowd in UE5 from 77 ms to 12.5 ms per frame
-- [scrye](https://giralfe.github.io/portfolio/scrye/): Monte Carlo electron transport and multislice electron-microscopy simulation in Python
-- [Particletoys](https://giralfe.github.io/portfolio/particle-and-fluid-simulation/): constrained particle system with a measured integrator study, and a stable-fluids solver with a free surface
-- [Procedural city from OpenStreetMap](https://giralfe.github.io/portfolio/osm-city-webgpu/): Rust and WebGPU compute shaders, clustered Forward+ shading
-- [Engram](https://giralfe.github.io/portfolio/engram-language/): a DSL for NPC behaviour compiled to libGDX state machines
+- [scrye](https://ralphwarrand.dev/scrye/): Monte Carlo electron transport and multislice electron-microscopy simulation in Python
+- [Particletoys](https://ralphwarrand.dev/particle-and-fluid-simulation/): constrained particle system with a measured integrator study, and a stable-fluids solver with a free surface
+- [Procedural city from OpenStreetMap](https://ralphwarrand.dev/osm-city-webgpu/): Rust and WebGPU compute shaders, clustered Forward+ shading
+- [Engram](https://ralphwarrand.dev/engram-language/): a DSL for NPC behaviour compiled to libGDX state machines
 
 ---
 
